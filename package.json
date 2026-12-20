@@ -1,0 +1,15 @@
+{
+  "name": "finance-duo",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "bun run --filter @finance-duo/api --filter @finance-duo/web dev",
+    "build": "bun run --filter @finance-duo/web build",
+    "start": "bun run --filter @finance-duo/api start",
+    "test": "bun test",
+    "typecheck": "bun run --filter '*' typecheck",
+    "db:generate": "bun run --filter @finance-duo/api db:generate",
+    "db:migrate": "bun run --filter @finance-duo/api db:migrate"
+  }
+}

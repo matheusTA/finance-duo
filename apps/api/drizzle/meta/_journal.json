@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797649977044,
+      "tag": "0000_noisy_kat_farrell",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797651595748,
+      "tag": "0001_person_active",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797736405145,
+      "tag": "0002_goal_accounts",
+      "breakpoints": true
+    }
+  ]
+}

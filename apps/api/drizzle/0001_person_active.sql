@@ -1,0 +1,1 @@
+ALTER TABLE `person` ADD `active` integer DEFAULT true NOT NULL;
